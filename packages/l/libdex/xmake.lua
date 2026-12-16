@@ -6,10 +6,14 @@ package("libdex")
     add_urls("https://github.com/luiox/libdex.git")
     -- Preserve the source revision already consumed by mjt's APK/DEX analysis.
     add_versions("0.0.1", "a5fae5a3c788d8d85bf32bd21633a84a9525927a")
+    -- 0.0.2 = 源仓声明版本号 0.0.2，依赖升到 libca 0.0.17 和 libjstr 0.0.5。
+    -- 自 0.0.1 以来其余提交只改文档。
+    add_versions("0.0.2", "9213128750650bab33fa3148b009a36bbac6ad4d")
 
-    -- Match the source project's dependency versions and the family module set.
-    add_deps("libca 0.0.16", {configs = {modules = "core,crypto,str,fs,env,io,json,net,http,process,opt,thread,log,zip,resources,i18n,test"}})
-    add_deps("libjstr 0.0.4")
+    -- 和家族里其它包一样只写裸名，版本由消费方的钉版决定。写死版本的话，钉了
+    -- 别的 libca 或 libjstr 版本的消费方会在依赖图里多出一个实例。
+    add_deps("libca", {configs = {modules = "core,crypto,str,fs,env,io,json,net,http,process,opt,thread,log,zip,resources,i18n,test"}})
+    add_deps("libjstr")
     add_deps("zlib")
 
     on_load(function (package)
