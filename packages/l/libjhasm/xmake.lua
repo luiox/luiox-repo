@@ -40,6 +40,11 @@ package("libjhasm")
     -- 常态）时，文本面不再被 Utf16String::to_utf8_string 重编码一票否决；
     -- 装配侧 unescape + modifiedUtf8 逐位还原，往返字节可逆。
     add_versions("0.3.3", "e4fb91fc16d82ef28998b88951b9beb6378502ee") -- 孤立代理转义合入 main 头  2026-10-29
+    -- 0.3.4 = 自 0.3.3 以来 16 个提交。新增 r 和 s 两种 Jasm 方言：jhasm/dialect.hpp 的 JvmDialect，assemble 按首行的方言声明选择，disassemble 和打印接口可以指定方言。
+    -- 方法体超过 64KB 时在编译前报带方法名和实际大小的诊断，goto 和 jsr 导出时自动加宽，两项都来自后端 libjbc 的跟进（源仓内联的 libjbc 0.4.22 跟进到 0.4.24）。
+    -- 编译和打印的诊断带成员归属，编译错误保留 Jasm 源位置；助记符反查改走 libjbc 码表；jvm_compiler 按常量、注解、方法体拆成多个文件；修 GCC 下的两处编译错误。
+    -- 源仓内联的 libjbc 0.4.24 与本仓 0.4.24 不是同一个提交，本仓从 0.4.26 起才带 CodeDom::encodedSize。包面的 libjbc 是裸名依赖，按包仓最新版解析。
+    add_versions("0.3.4", "799926d57c4f7f3c7d4c869734353203954e03f3") -- r/s 双方言合入 main 头  2026-11-17
 
     -- 后端依赖按版本分支（uikit 同款 on_load 动态 deps；包定义静态 add_deps
     -- 不吃消费方 requireconfs（实测），故 libca 静态、后端分支动态）。
