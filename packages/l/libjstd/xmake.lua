@@ -22,6 +22,10 @@ package("libjstd")
     -- 语义版本名 + 锁定 commit。版本条目只追加、不修改。
     -- 0.0.1 = 首个独立仓基线（命名空间 jstd，MIT，headeronly）。
     add_versions("0.0.1", "ce7cfc15bf297a655a9d4cbf12a130f8f1516aa4") -- 迁移基线 2026-10-12
+    -- 0.0.2 = 源仓根 xmake.lua 首次声明 set_version，版本号与词条对齐；
+    -- libca 升到家族统一的 0.0.17（模块仍是 core）。自 0.0.1 以来新增了
+    -- CI 配置，源码只有注释的变更，没有代码逻辑变更。
+    add_versions("0.0.2", "547b9ed5b1c0673991a752a61af9d069bc267b94") -- 声明版本号 + libca 0.0.17 2026-12-17
 
     -- libca modules 对齐消费项目（mjbase/mjt）LUIOX_LIBCA_MODULES 家族统一
     -- 超集：包定义 add_deps 不吃消费方 requireconfs（实测），更小模块集会让
