@@ -30,6 +30,10 @@ package("libjdk_finder")
     -- MSVC 探测收敛 probe_msvc（cl+INCLUDE 就绪判定与 vcvarsall 补足）。
     -- 无接口变更。
     add_versions("0.1.1", "73609bbd4c0c4f08de1d22ffcdcf6351200eebc1") -- 厂商嵌套布局漏扫修复 + vcvarsall UTF-8 转码 2026-10-30
+    -- 0.1.2 = 源仓根 xmake.lua 首次声明 set_version，版本号与词条对齐；
+    -- libca 升到家族统一的 0.0.17（模块仍是 core、fs、env）。自 0.1.1 以来
+    -- 只有注释、文档和 CI 配置的变更，没有代码逻辑变更。
+    add_versions("0.1.2", "2b14e43dba5e5f5d508994fe43352143b861059f") -- 声明版本号 + libca 0.0.17 2026-12-17
 
     -- libca modules：对齐消费项目（mjbase/mjt）root xmake.lua 的
     -- LUIOX_LIBCA_MODULES 家族统一超集。包定义 add_deps 不吃消费方的

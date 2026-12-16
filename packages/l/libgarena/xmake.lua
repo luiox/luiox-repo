@@ -51,6 +51,10 @@ package("libgarena")
     -- 回退 bump（与 createArray 对齐）；growChunk 对齐放大前先判溢出、
     -- alloc(0) 不放行非法对齐（溢出诊断口径统一）。无接口变更。
     add_versions("0.0.5", "12807cd870a2f3d3a8a704f6c599787011c854ac") -- 多 chunk reset 修复 + 溢出诊断统一 2026-10-30
+    -- 0.0.6 = 源仓根 xmake.lua 首次声明 set_version，版本号与词条对齐；
+    -- libca 升到家族统一的 0.0.17（模块仍是 core）。自 0.0.5 以来只有注释、
+    -- 文档和 CI 配置的变更，没有代码逻辑变更。
+    add_versions("0.0.6", "6dff8b40d1bd352b4c838b0708ae1b1918c63fee") -- 声明版本号 + libca 0.0.17 2026-12-17
 
     -- 公开头/实现的传递依赖（见头部链接说明）：省略则消费方分别在编译期
     -- （libca 头）或链接期（libca_core 符号）炸 C1083/LNK2019。

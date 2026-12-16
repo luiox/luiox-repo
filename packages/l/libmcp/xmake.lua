@@ -25,6 +25,10 @@ package("libmcp")
     -- "libmcp vendored 同步 v2" 改道独立仓发版（9 文件与 vendored 内容
     -- 逐字节一致，经 diff 核对）。独立仓 unittest 54/54。
     add_versions("0.1.0", "dcc72bdc014536cbc46c5977bdcb15b33eb26929")
+    -- 0.1.1 = set_version 与词条版本对齐；libca 从 0.0.7 升到家族统一的
+    -- 0.0.17，并在源仓写明 17 个模块的集合（与下方 add_deps 一致）。
+    -- 自 0.1.0 以来源仓只有这一个提交，没有代码变更。
+    add_versions("0.1.1", "1a6050b69bbe7632ebf24f3594e04283aa3dd489")
     -- libmcp 公开暴露 libca 类型（mcp.hpp 等），public 传导。
     -- 范围约束（>=0.0.7）：libca 0.0.8 为纯新增 API（opt HelpTable，
     -- ），向后兼容；消费方项目级精确 pin（如 libca 0.0.8）与

@@ -44,12 +44,13 @@ GIT_CONFIG_KEY_1=https.proxy GIT_CONFIG_VALUE_1= xmake ...
 | [libca](packages/l/libca/xmake.lua) | 0.0.1 – 0.0.17 | [luiox/libca](https://github.com/luiox/libca) |
 | [libdex](packages/l/libdex/xmake.lua) | 0.0.1 | [luiox/libdex](https://github.com/luiox/libdex) |
 | [libjbc](packages/l/libjbc/xmake.lua) | 0.1.0 – 0.4.16 | [luiox/libjbc](https://github.com/luiox/libjbc) |
-| [libgarena](packages/l/libgarena/xmake.lua) | 0.0.1 – 0.0.5 | [luiox/libgarena](https://github.com/luiox/libgarena) |
-| [libjdk_finder](packages/l/libjdk_finder/xmake.lua) | 0.0.1 – 0.1.1 | [luiox/libjdk_finder](https://github.com/luiox/libjdk_finder) |
+| [libgarena](packages/l/libgarena/xmake.lua) | 0.0.1 – 0.0.6 | [luiox/libgarena](https://github.com/luiox/libgarena) |
+| [libjdk_finder](packages/l/libjdk_finder/xmake.lua) | 0.0.1 – 0.1.2 | [luiox/libjdk_finder](https://github.com/luiox/libjdk_finder) |
+| [libjstd](packages/l/libjstd/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libjstd](https://github.com/luiox/libjstd) |
 | [libjstr](packages/l/libjstr/xmake.lua) | 0.0.1 – 0.0.5 | [luiox/libjstr](https://github.com/luiox/libjstr) |
-| [libjzip](packages/l/libjzip/xmake.lua) | 0.0.1 – 0.0.3 | [luiox/libjzip](https://github.com/luiox/libjzip) |
+| [libjzip](packages/l/libjzip/xmake.lua) | 0.0.1 – 0.0.6 | [luiox/libjzip](https://github.com/luiox/libjzip) |
 | [libjbytecode](packages/l/libjbytecode/xmake.lua) | 0.0.1 – 0.0.3 | [luiox/libjbytecode](https://github.com/luiox/libjbytecode) |
-| [libmcp](packages/l/libmcp/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libmcp](https://github.com/luiox/libmcp) |
+| [libmcp](packages/l/libmcp/xmake.lua) | 0.0.1 – 0.1.1 | [luiox/libmcp](https://github.com/luiox/libmcp) |
 | [mjbase](packages/m/mjbase/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/mjbase](https://github.com/luiox/mjbase) |
 | [micon](packages/m/micon/xmake.lua) | 0.2.0 | [luiox/micon](https://github.com/luiox/micon) |
 | [duilib](packages/d/duilib/xmake.lua) | 0.1.0 | [luiox/DuiLib_DuiEditor](https://github.com/luiox/DuiLib_DuiEditor) |
