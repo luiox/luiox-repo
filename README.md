@@ -42,8 +42,9 @@ GIT_CONFIG_KEY_1=https.proxy GIT_CONFIG_VALUE_1= xmake ...
 | 包 | 版本 | 源码 |
 |---|---|---|
 | [libca](packages/l/libca/xmake.lua) | 0.0.1 – 0.0.17 | [luiox/libca](https://github.com/luiox/libca) |
-| [libdex](packages/l/libdex/xmake.lua) | 0.0.1 | [luiox/libdex](https://github.com/luiox/libdex) |
-| [libjbc](packages/l/libjbc/xmake.lua) | 0.1.0 – 0.4.16 | [luiox/libjbc](https://github.com/luiox/libjbc) |
+| [libdex](packages/l/libdex/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libdex](https://github.com/luiox/libdex) |
+| [libjbc](packages/l/libjbc/xmake.lua) | 0.1.0 – 0.4.30 | [luiox/libjbc](https://github.com/luiox/libjbc) |
+| [libjclassfile](packages/l/libjclassfile/xmake.lua) | 0.0.1 – 0.0.3 | [luiox/libjclassfile](https://github.com/luiox/libjclassfile) |
 | [libgarena](packages/l/libgarena/xmake.lua) | 0.0.1 – 0.0.6 | [luiox/libgarena](https://github.com/luiox/libgarena) |
 | [libjdk_finder](packages/l/libjdk_finder/xmake.lua) | 0.0.1 – 0.1.2 | [luiox/libjdk_finder](https://github.com/luiox/libjdk_finder) |
 | [libjstd](packages/l/libjstd/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libjstd](https://github.com/luiox/libjstd) |
