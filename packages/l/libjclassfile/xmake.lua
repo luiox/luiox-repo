@@ -25,6 +25,9 @@ package("libjclassfile")
     -- 0.0.2 = jstr 命名空间对齐发布版 libjstr + 自研测试门面 + 双平台 CI。
     add_versions("0.0.1", "1130c16f35cbcfeef6770ba1f8fb2362e5fc8ff1") -- 基线（勿消费）  2026-10-12
     add_versions("0.0.2", "aabc22e1858279e2d98ef517d7d5160801b85c95") -- 命名空间对齐    2026-10-12
+    -- 0.0.3 = 自 0.0.2 以来 7 个提交，其中 6 个改源码和测试，1 个只改文档。ClassFile 新增 adoptAttribute / adoptField / adoptMethod 所有权采纳入口。
+    -- 畸形输入下的修复：模块类降级时指令引用的 CpModule / CpPackage 随指令保留，不再释放后使用；CpRef 指令写路径遇到 null 条目时写前抛 InvalidClassException；ConstPool 迭代器跳过空槽不再卡死，set 拒绝宽槽和窄槽错配；CodeAttribute::cpAccesses 补上指令引用循环。
+    add_versions("0.0.3", "9cb16103f5bb397a9cb4a1fe09a53932f11cd7dc") -- adopt 采纳入口 + 畸形输入修复  2026-10-14
 
     -- libca modules 对齐消费项目（mjbase/mjt）LUIOX_LIBCA_MODULES 家族统一
     -- 超集：包定义 add_deps 不吃消费方 requireconfs（实测），更小模块集会让
