@@ -73,6 +73,12 @@ package("libca")
     -- failed to read）；crypto SHA-3 按 FIPS 202 重写（NIST 官方向量锁定）。
     -- 上游 CHANGELOG [0.0.16] 无接口不兼容。
     add_versions("0.0.16", "38deb16fe1fc97ee00e5bea3d38ee06a1b12874d") -- fs 读 stdio + SHA-3 重写 2026-10-19
+    -- 0.0.17 = 自 0.0.16 以来 16 个提交，加上定版提交。thread 新增 ScheduledExecutor：有界的延迟和周期任务调度，返回取消句柄和 future。
+    -- time 为 Duration 和 Timestamp 增加带溢出检查的 constexpr 运算，以及负 Unix 时间戳向下取整的接口。
+    -- str 增加拥有型 UTF-16 转换和编码名归一，其余提交是文档和单元测试。
+    -- 不兼容：移除 core/wrapper.hpp 里已弃用的 ca::Singleton<T>。默认构造的单例改用 ca::MeyersSingleton<T>::get_instance()，带构造参数的实例由调用方自己持有。上游 CHANGELOG 的 0.0.17 小节和 README 的迁移小节有说明。
+    -- 模块依赖表与源仓各模块的 add_deps 一致，没有新增第三方依赖。
+    add_versions("0.0.17", "60b0614db36539a75871e90e41e621053247b5ad") -- 定版，ScheduledExecutor、时间边界检查、移除 Singleton 2026-12-17
 
     -- libca_str 的 format.hpp 在公开头里包含 fmt/core.h，str 以 fmt(header-only)
     -- 为公开接口依赖，包必须传递声明，消费方才能拿到 fmt 的包含路径。
