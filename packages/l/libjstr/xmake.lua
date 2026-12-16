@@ -38,6 +38,9 @@ package("libjstr")
     -- 新增 mutf8_to_wtf8 拥有型重载与 mutf8_to_utf16 / utf16_to_mutf8 码元桥
     -- （Mutf8ToUtf16Options 可选容忍混淆器裸 NUL 与标准 UTF-8 四字节，默认拒绝）。
     add_versions("0.0.4", "ed45844467d324045fcbfe8becd32dd7a6ee5228") -- 审计修正 + UTF-16 码元桥 2026-10-21
+    -- 0.0.5 = 源仓根 xmake.lua 首次声明 set_version，版本号与词条对齐；libca 升到家族
+    -- 统一的 0.0.17，用到的模块仍是 core 和 str。自 0.0.4 以来只有文档变更，没有代码变更。
+    add_versions("0.0.5", "bd798b4a2703042ad04404e7aaa3656b89d4f4a8") -- 声明版本号 + libca 0.0.17 2026-12-17
 
     -- 公开头/实现的传递依赖（见头部链接说明）：省略则消费方分别在编译期
     -- （libca 头）或链接期（libca_str 符号）炸 C1083/LNK2019。
