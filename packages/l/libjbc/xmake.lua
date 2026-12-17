@@ -61,6 +61,10 @@ package("libjbc")
     -- 清理——Grunt 恰好爱往里塞几 MB 的垃圾（260705 语料 79 类中招），这些类的死代码
     -- 普查/清理全部停摆。现在属性原样保留，类内其余死条目照常清走。单测覆盖两面。
     add_versions("0.4.29", "ac8387625b22c55003676e04a93755db065c0e62") -- 2026-11-17
+    -- 0.4.30 = 源仓版本号与词条对齐：set_version 从 0.4.26 改到 0.4.30，
+    -- get_lib_version 跟着返回 0.4.30；libca 升到家族统一的 0.0.17，模块集合不变。
+    -- 自 0.4.29 以来没有代码变更。
+    add_versions("0.4.30", "ed19ce61520632e93536cb95ce15ca0a81d0cdd5") -- 声明版本号 + libca 0.0.17 2026-12-17
 
     -- libca modules 对齐消费项目（mjbase/mjt）LUIOX_LIBCA_MODULES 家族统一
     -- 超集：包定义 add_deps 不吃消费方 requireconfs（实测），更小模块集会让

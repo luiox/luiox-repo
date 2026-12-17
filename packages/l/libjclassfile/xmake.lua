@@ -25,6 +25,12 @@ package("libjclassfile")
     -- 0.0.2 = jstr 命名空间对齐发布版 libjstr + 自研测试门面 + 双平台 CI。
     add_versions("0.0.1", "1130c16f35cbcfeef6770ba1f8fb2362e5fc8ff1") -- 基线（勿消费）  2026-10-12
     add_versions("0.0.2", "aabc22e1858279e2d98ef517d7d5160801b85c95") -- 命名空间对齐    2026-10-12
+    -- 0.0.3 = 自 0.0.2 以来 10 个提交：6 个是读写路径的修复，1 个只改文档，3 个是定版。
+    -- 修复：ClassFile 新增 adoptAttribute / adoptField / adoptMethod 所有权采纳入口；
+    -- ConstPool 迭代器跳过空槽并校验宽槽配对；CpRef 指令写路径前置校验；
+    -- CodeAttribute::cpAccesses 补上指令引用循环。
+    -- 定版：根 xmake.lua 声明版本号，libca 升到 0.0.17，libjstr 升到 0.0.5。
+    add_versions("0.0.3", "adb960006bb5dd4754ff67aeebc0d64873e16f80") -- adopt 采纳入口 + 读写路径修复 + 声明版本号  2026-12-17
 
     -- libca modules 对齐消费项目（mjbase/mjt）LUIOX_LIBCA_MODULES 家族统一
     -- 超集：包定义 add_deps 不吃消费方 requireconfs（实测），更小模块集会让
