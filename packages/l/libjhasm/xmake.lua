@@ -40,6 +40,11 @@ package("libjhasm")
     -- 常态）时，文本面不再被 Utf16String::to_utf8_string 重编码一票否决；
     -- 装配侧 unescape + modifiedUtf8 逐位还原，往返字节可逆。
     add_versions("0.3.3", "e4fb91fc16d82ef28998b88951b9beb6378502ee") -- 孤立代理转义合入 main 头  2026-10-29
+    -- 0.3.4 = 自 0.3.3 以来 20 个提交。功能：新增 r 和 s 两种 JAsm 方言；方法体 64KB
+    -- 预检诊断；编译和打印的诊断带上下文，错误归属到成员，编译保留源位置。
+    -- 内部：jvm_compiler 拆成常量、注解、方法体三面；opcode 反查表改用 libjbc 码表。
+    -- 定版：源仓声明版本号 0.3.4，libca 升到 0.0.17，libjbc 从仓内联定义改走本仓词条 0.4.30。
+    add_versions("0.3.4", "c6ff2ebc9464b933fe03e7d46d5d2a232b8ccbda") -- r/s 方言 + 诊断改进 + 定版  2026-12-17
 
     -- 后端依赖按版本分支（uikit 同款 on_load 动态 deps；包定义静态 add_deps
     -- 不吃消费方 requireconfs（实测），故 libca 静态、后端分支动态）。

@@ -9,7 +9,7 @@ luiox 自研库的 xmake **包定义仓**（package definitions only）。库源
 
 ```lua
 add_repositories("luiox-repo https://github.com/luiox/luiox-repo.git")
-add_requires("libca 0.0.7")
+add_requires("libca 0.0.17")
 ```
 
 开发机全局（对本机所有项目生效，`xrepo` 命令行场景适用）：
@@ -44,9 +44,13 @@ GIT_CONFIG_KEY_1=https.proxy GIT_CONFIG_VALUE_1= xmake ...
 | [libca](packages/l/libca/xmake.lua) | 0.0.1 – 0.0.17 | [luiox/libca](https://github.com/luiox/libca) |
 | [libdex](packages/l/libdex/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libdex](https://github.com/luiox/libdex) |
 | [libjbc](packages/l/libjbc/xmake.lua) | 0.1.0 – 0.4.30 | [luiox/libjbc](https://github.com/luiox/libjbc) |
+| [libjblw](packages/l/libjblw/xmake.lua) | 0.0.1 | [luiox/libjblw](https://github.com/luiox/libjblw) |
 | [libjclassfile](packages/l/libjclassfile/xmake.lua) | 0.0.1 – 0.0.3 | [luiox/libjclassfile](https://github.com/luiox/libjclassfile) |
 | [libgarena](packages/l/libgarena/xmake.lua) | 0.0.1 – 0.0.6 | [luiox/libgarena](https://github.com/luiox/libgarena) |
+| [libjhasm](packages/l/libjhasm/xmake.lua) | 0.0.1 – 0.3.4 | [luiox/libjhasm](https://github.com/luiox/libjhasm) |
 | [libjdk_finder](packages/l/libjdk_finder/xmake.lua) | 0.0.1 – 0.1.2 | [luiox/libjdk_finder](https://github.com/luiox/libjdk_finder) |
+| [libjninfra](packages/l/libjninfra/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libjninfra](https://github.com/luiox/libjninfra) |
+| [libjsim](packages/l/libjsim/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libjsim](https://github.com/luiox/libjsim) |
 | [libjstd](packages/l/libjstd/xmake.lua) | 0.0.1 – 0.0.2 | [luiox/libjstd](https://github.com/luiox/libjstd) |
 | [libjstr](packages/l/libjstr/xmake.lua) | 0.0.1 – 0.0.5 | [luiox/libjstr](https://github.com/luiox/libjstr) |
 | [libjzip](packages/l/libjzip/xmake.lua) | 0.0.1 – 0.0.6 | [luiox/libjzip](https://github.com/luiox/libjzip) |
@@ -58,11 +62,12 @@ GIT_CONFIG_KEY_1=https.proxy GIT_CONFIG_VALUE_1= xmake ...
 | [uikit](packages/u/uikit/xmake.lua) | 0.1.0 | [luiox/uikit](https://github.com/luiox/uikit) |
 
 > libca 0.0.7 起包内不再含 em（已拆分至独立仓库）。0.0.2 为嵌入式代快照，勿在桌面消费。
-> libmcp 依赖 libca 0.0.7（public 传导）；libmcp 0.0.1 头文件安装布局有缺陷，勿消费。
-> libca 按需子库：`add_requires("libca 0.0.7", {configs = {modules = "core,str,json"}})`，
+> libmcp 的词条给 libca 声明了公开传递依赖，下界 0.0.7；0.1.1 起按 libca 0.0.17 构建。libmcp 0.0.1 头文件安装布局有缺陷，勿消费。
+> libca 按需子库：`add_requires("libca 0.0.17", {configs = {modules = "core,str,json"}})`，
 > links 按 MODULE_DEPS 依赖闭包裁剪；`all`（默认）= 除 test 外全部模块；
 > test 须显式点名（消费方自带 gtest）；未知名直接报错。
 > uikit 整包（默认）依赖 duilib（windows）；linux/macos 消费主题引擎须
 > `add_requires("uikit 0.1.0", {configs = {core_only = true}})`。
+> libjbytecode 和 libjblw 已退役，词条只留作历史记录，新项目不要再用。
 
 新增包：`packages/<包名首字母>/<包名>/xmake.lua`，参考 libca 现有定义。
